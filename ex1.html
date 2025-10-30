@@ -1,0 +1,49 @@
+<!-- VOCÊ É RESPONSÁVEL PELA CRIAÇÃO DE UM SISTEMA E CADASTRO DE USUÁRIO
+NESTE CADASTRO DEVE CONTER: NOME, IDADE, CEP, COR DO CABELO, ALTURA.
+SE O USUARIO TIVER CABELO LOIRO, DEVE ALERTAR "USUARIO LOIRO"
+SE O USUARIO TIVER 18 ANOS OU MAIS DE IDADE, DEVE ALERTAR "USUARIO MAIOR DE IDADE"
+SE O USUARIO TIVER MENOS DE 18 ANOS, DEVE ALERTAR "USUARIO MENOR DE IDADE"
+
+
+
+AO FINAL, O SISTEMA DEVE MOSTRAR OS DADOS DO USUÁRIO DA SEGUINTE FORMA
+NO CONSOLE:
+Nome: NOMEDOUSUARIO
+Idade: IDADEDOSUARIO
+CEP: CEPDOUSUARIO
+Altura: ALTURADOUSUARIO. -->
+
+
+
+<script>
+    const nome = prompt('Digite seu nome:')
+    const idade = +prompt('Digite sua idade:')
+    const cep = +prompt('Digite o seu cep:')
+    const corCabelo = prompt('Digite a cor do seu cabelo:')
+    const altura = +prompt('Digite sua altura:')
+
+    //Nome:
+    console.log('Nome: ' + nome)
+
+    //Idade:
+    if(idade >= 18){
+        console.log('Usuário maior de idade')
+    }
+    else{
+        console.log('Usuário menor de idade')
+    }
+
+    //Cep:
+    console.log('CEP: ' + cep)
+
+    //Altura:
+    console.log('Altura: ' + altura)
+
+    //Cor de Cabelo
+    if(corCabelo == 'loiro'){
+        console.log('Usuário Loiro')
+    }
+    else{
+        console.log('Cor do Cabelo: ' + corCabelo)
+    }
+</script>
